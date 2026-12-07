@@ -12,7 +12,6 @@
 <style>
   :root {
     --navy: #0D3F5A;
-    --navy-dark: #092E42;
     --sky: #86C9E3;
     --sky-light: #DFF1F8;
     --cta: #B8338A;
@@ -22,7 +21,7 @@
     --text: #1E3B4B;
     --muted: #4D6A7A;
     --line: #E2E9EE;
-    --radius: 12px;
+    --radius: 10px;
   }
 
   * { box-sizing: border-box; }
@@ -31,15 +30,15 @@
     background: var(--page);
     color: var(--text);
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
+    font-size: 15px;
+    line-height: 1.5;
     -webkit-font-smoothing: antialiased;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
   }
 
-  h1, h2 {
+  h1 {
     font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
     font-weight: 800;
     margin: 0;
@@ -57,10 +56,9 @@
   .nav {
     max-width: 1120px;
     margin: 0 auto;
-    padding: 14px 24px;
+    padding: 12px 24px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
   }
   .brand {
     display: inline-flex;
@@ -69,12 +67,12 @@
     text-decoration: none;
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-weight: 800;
-    font-size: 17px;
+    font-size: 16px;
     color: var(--navy);
   }
   .brand img {
-    width: 36px;
-    height: 36px;
+    width: 32px;
+    height: 32px;
     border-radius: 50%;
     object-fit: cover;
   }
@@ -85,48 +83,48 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 48px 20px;
+    padding: 28px 16px;
   }
 
   .thank-card {
-    max-width: 620px;
+    max-width: 480px;
     width: 100%;
     background: var(--white);
-    border: 2px solid var(--navy);
-    border-radius: 16px;
+    border: 1.5px solid var(--navy);
+    border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 18px 40px rgba(13, 63, 90, 0.08);
+    box-shadow: 0 12px 30px rgba(13, 63, 90, 0.07);
   }
 
   .card-banner {
     background: var(--navy);
     color: var(--sky-light);
-    padding: 18px 32px;
+    padding: 12px 24px;
     display: flex;
     align-items: center;
-    gap: 10px;
-    font-size: 14px;
+    gap: 8px;
+    font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
   }
   .card-banner span {
     color: var(--sky);
-    font-size: 18px;
+    font-size: 15px;
   }
 
   .card-body {
-    padding: 36px 36px 32px;
+    padding: 24px 26px 22px;
   }
 
   .card-body h1 {
-    font-size: clamp(26px, 3.5vw, 34px);
-    line-height: 1.15;
-    margin-bottom: 16px;
+    font-size: 23px;
+    line-height: 1.2;
+    margin-bottom: 10px;
   }
 
   .card-body p {
-    margin: 0 0 18px;
+    margin: 0 0 14px;
     color: var(--text);
   }
 
@@ -135,25 +133,24 @@
     background: var(--sky-light);
     border: 1px solid var(--sky);
     border-radius: var(--radius);
-    padding: 20px 24px;
-    margin: 26px 0;
+    padding: 12px 16px;
+    margin: 16px 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
+    gap: 12px;
   }
   .access-label {
-    font-size: 12.5px;
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.07em;
     text-transform: uppercase;
     color: var(--muted);
-    margin-bottom: 4px;
+    margin-bottom: 2px;
   }
   .access-code {
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 26px;
+    font-size: 20px;
     font-weight: 800;
     color: var(--navy);
     letter-spacing: 0.03em;
@@ -162,10 +159,10 @@
     background: var(--white);
     color: var(--navy);
     border: 1px solid var(--navy);
-    border-radius: 8px;
-    padding: 10px 16px;
+    border-radius: 7px;
+    padding: 7px 13px;
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 700;
     cursor: pointer;
     transition: background 0.15s ease, color 0.15s ease;
@@ -181,31 +178,31 @@
     align-items: center;
     justify-content: center;
     width: 100%;
-    gap: 10px;
+    gap: 8px;
     background: var(--cta);
     color: #FFFFFF;
     text-decoration: none;
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 700;
-    padding: 17px 32px;
-    border-radius: 10px;
+    padding: 13px 24px;
+    border-radius: 9px;
     transition: background 0.15s ease, transform 0.15s ease;
-    margin-bottom: 22px;
+    margin-bottom: 14px;
   }
   .btn:hover { background: var(--cta-hover); transform: translateY(-1px); }
 
   .bookmark-tip {
-    font-size: 15.5px;
+    font-size: 13.5px;
     color: var(--muted);
     text-align: center;
-    margin-bottom: 24px !important;
+    margin-bottom: 16px !important;
   }
 
   .signoff {
     border-top: 1px solid var(--line);
-    padding-top: 20px;
-    font-size: 15.5px;
+    padding-top: 14px;
+    font-size: 13.5px;
     color: var(--muted);
     margin-bottom: 0 !important;
   }
@@ -217,26 +214,21 @@
   footer {
     background: var(--navy);
     color: var(--sky-light);
-    padding: 28px 0;
-    font-size: 14.5px;
+    padding: 18px 0;
+    font-size: 13.5px;
   }
   .footer-inner {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 16px;
+    gap: 12px;
   }
   .footer-inner a {
     color: #FFFFFF;
     text-decoration: none;
   }
   .footer-inner a:hover { color: var(--sky); }
-
-  @media (max-width: 600px) {
-    .card-body { padding: 26px 22px; }
-    .card-banner { padding: 16px 22px; }
-  }
 </style>
 </head>
 <body>
@@ -256,8 +248,8 @@
       <span>✓</span> Order confirmed · Instant access ready
     </div>
     <div class="card-body">
-      <h1>Hi! We are so glad to have you with us!</h1>
-      <p>You have just taken one of the most important steps towards making your move to Spain a reality. <strong>The Ultimate Relocation Blueprint</strong> is everything we wish we had had when we started planning our own move.</p>
+      <h1>Hi! So glad to have you with us!</h1>
+      <p>You've just taken a huge step towards making your move to Spain a reality. <strong>The Ultimate Relocation Blueprint</strong> is everything we wish we had when planning our own move.</p>
 
       <div class="access-box">
         <div>
@@ -269,10 +261,10 @@
 
       <a href="https://blueprint.thortheswedes.com" target="_blank" rel="noopener noreferrer" class="btn">Access Blueprint →</a>
 
-      <p class="bookmark-tip"><strong>Tip:</strong> Bookmark the dashboard — you will be coming back to it again and again.</p>
+      <p class="bookmark-tip"><strong>Tip:</strong> Bookmark the dashboard - you'll come back to it often.</p>
 
       <p class="signoff">
-        Keep an eye on your inbox over the next few days too. We will be sharing a few things to help you get the most out of it. ☀️<br><br>
+        Keep an eye on your inbox over the next few days too, we'll share a few things to help you get the most out of it. ☀️<br>
         <strong>Hanna @Thortheswedes</strong>
       </p>
     </div>
