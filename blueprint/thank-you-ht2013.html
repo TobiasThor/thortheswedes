@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Welcome · Ultimate Relocation Blueprint · ThorTheSwedes</title>
+<title>Welcome · Ultimate Relocation Blueprint · Thortheswedes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="images/hanna-tobias.png">
 <style>
   :root {
@@ -29,7 +31,7 @@
     margin: 0;
     background: var(--page);
     color: var(--text);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Inter', -apple-system, sans-serif;
     font-size: 16px;
     line-height: 1.6;
     min-height: 100vh;
@@ -38,7 +40,7 @@
   }
 
   h1 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-weight: 700;
     margin: 0;
     color: var(--navy);
@@ -69,7 +71,7 @@
     align-items: center;
     gap: 10px;
     text-decoration: none;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-weight: 700;
     font-size: 16px;
     color: var(--navy);
@@ -106,7 +108,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -154,7 +156,7 @@
   }
 
   .access-code {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: 20px;
     font-weight: 700;
     color: var(--navy);
@@ -166,7 +168,7 @@
     border: 1px solid var(--navy);
     border-radius: 7px;
     padding: 7px 13px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: 13px;
     font-weight: 700;
     cursor: pointer;
@@ -186,7 +188,7 @@
     background: var(--cta);
     color: #FFFFFF;
     text-decoration: none;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
     font-size: 16px;
     font-weight: 700;
     padding: 13px 24px;
@@ -239,15 +241,19 @@
   .footer-inner a:hover {
     color: var(--sky);
   }
+
+  .steps { list-style: none; padding: 0; margin: 18px 0; display: flex; flex-direction: column; gap: 12px; }
+  .steps li { display: flex; gap: 12px; align-items: flex-start; }
+  .steps .n { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--sky-light); color: var(--navy); font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; }
 </style>
 </head>
 <body>
 
 <header class="nav-wrap">
   <nav class="nav" aria-label="Main">
-    <a href="/" class="brand">
+    <a href="/blueprint/" class="brand">
       <img src="images/hanna-tobias.png" alt="Hanna &amp; Tobias Thor">
-      <span>ThorTheSwedes</span>
+      <span>Thortheswedes</span>
     </a>
   </nav>
 </header>
@@ -255,27 +261,33 @@
 <main>
   <div class="thank-card">
     <div class="card-banner">
-      <span>✓</span> Order confirmed · Instant access ready
+      <span>✓</span> Payment confirmed · Your Blueprint is ready
     </div>
     <div class="card-body">
-      <h1>Hi! So glad to have you with us!</h1>
-      <p>You've just taken a huge step towards making your move to Spain a reality. <strong>The Ultimate Relocation Blueprint</strong> is everything we wish we had when planning our own move.</p>
+      <h1>Welcome, we're so glad you're here.</h1>
+      <p>Your <strong>Ultimate Relocation Blueprint</strong> is ready. It's everything we wish we'd had when we planned our own move, and now it's yours.</p>
+
+      <ol class="steps">
+        <li><span class="n">1</span><span>Copy your access code below.</span></li>
+        <li><span class="n">2</span><span>Open your dashboard and paste it in.</span></li>
+        <li><span class="n">3</span><span>Skim the guide first, then open the 12-Month Master Timeline. It shows you what to do first, so the rest falls into place.</span></li>
+      </ol>
 
       <div class="access-box">
         <div>
-          <div class="access-label">Your Access Code</div>
+          <div class="access-label">Your access code</div>
           <div class="access-code" id="codeText">blueplan</div>
         </div>
         <button type="button" class="copy-btn" onclick="navigator.clipboard.writeText('blueplan'); this.textContent='Copied ✓';">Copy code</button>
       </div>
 
-      <a href="https://blueprint.thortheswedes.com" target="_blank" rel="noopener noreferrer" class="btn">Access Blueprint →</a>
+      <a href="https://blueprint.thortheswedes.com" target="_blank" rel="noopener noreferrer" class="btn">Open my Blueprint →</a>
 
-      <p class="bookmark-tip"><strong>Tip:</strong> Bookmark the dashboard - you'll come back to it often.</p>
+      <p class="bookmark-tip"><strong>Tip:</strong> bookmark your dashboard now. You'll come back to it at every stage of the move.</p>
 
       <p class="signoff">
-        Keep an eye on your inbox over the next few days too, we'll share a few things to help you get the most out of it. ☀️<br>
-        <strong>Hanna @Thortheswedes</strong>
+        Over the next few days we'll email you a few tips to help you get the most out of it. If anything doesn't work, just reply or write to hello@thortheswedes.com. We answer every message ourselves. ☀️<br>
+        <strong>Hanna &amp; Tobias</strong>
       </p>
     </div>
   </div>
@@ -283,7 +295,7 @@
 
 <footer>
   <div class="container footer-inner">
-    <span>© 2026 ThorTheSwedes · Thor Projects AB</span>
+    <span>© 2026 Thortheswedes · Thor Projects AB</span>
     <a href="mailto:hello@thortheswedes.com">hello@thortheswedes.com</a>
   </div>
 </footer>

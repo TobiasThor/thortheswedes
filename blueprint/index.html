@@ -3,847 +3,536 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ultimate Relocation Blueprint · ThorTheSwedes</title>
-<meta name="description" content="The step-by-step guide, interactive checklists and relocation dashboard for families moving to Spain. Made by Hanna &amp; Tobias. €29 until New Year's (regularly €59).">
+<title>Ultimate Relocation Blueprint · Move your family to Spain with a clear plan</title>
+<meta name="description" content="The private dashboard families use to plan their move to Spain: the step-by-step guide, 5 planning tools, 4 bonus resources and our trusted contacts. €29 until 31 December, then €59.">
 <link rel="icon" href="images/hanna-tobias.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
   :root {
     --navy: #0D3F5A;
-    --navy-dark: #092E42;
+    --navy-deep: #082C40;
     --sky: #86C9E3;
-    --sky-light: #DFF1F8;
-    --cta: #B8338A;
-    --cta-hover: #992772;
+    --sky-light: #E6F4FA;
+    --sand: #DBC3A2;
+    --sand-light: #F6EEE3;
     --page: #FBF7F1;
     --white: #FFFFFF;
     --text: #1E3B4B;
-    --muted: #4D6A7A;
-    --line: #E2E9EE;
-    --star: #E69500;
-    --radius: 12px;
+    --muted: #536F7E;
+    --line: #E4E9EC;
+    --cta: #B8338A;
+    --cta-hover: #9A276F;
+    --star: #E8A317;
+    --radius: 16px;
   }
-
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--page);
-    color: var(--text);
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-size: 18px;
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-  }
-
+  html { scroll-behavior: smooth; scroll-padding-top: 264px; }
+  body { margin: 0; background: var(--page); color: var(--text); font-family: 'Inter', -apple-system, sans-serif; font-size: 18px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
   img { max-width: 100%; display: block; }
-  a { color: inherit; }
+  h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--navy); margin: 0; letter-spacing: -0.025em; }
+  h1 { font-weight: 800; }
+  h2 { font-weight: 800; font-size: clamp(32px, 4.2vw, 48px); line-height: 1.1; }
+  h3 { font-weight: 700; }
+  p { margin: 0 0 16px; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+  .narrow { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 96px 0; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cta); margin-bottom: 14px; }
+  .center { text-align: center; }
+  .mark { background: linear-gradient(transparent 62%, rgba(134, 201, 227, 0.55) 62%); padding: 0 2px; }
 
-  h1, h2, h3 {
-    font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
-    font-weight: 800;
-    margin: 0;
-    color: var(--navy);
-    letter-spacing: -0.025em;
-  }
+  /* Buttons */
+  .btn { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; background: var(--cta); color: #FFF; text-decoration: none; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 19px; padding: 18px 36px; border-radius: 14px; box-shadow: 0 10px 24px rgba(184, 51, 138, 0.28); transition: transform .15s ease, background .15s ease; text-align: center; line-height: 1.2; }
+  .btn small { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 13.5px; opacity: 0.92; margin-top: 4px; }
+  .btn:hover { background: var(--cta-hover); transform: translateY(-2px); }
+  .btn-sm { font-size: 15px; padding: 11px 20px; border-radius: 10px; box-shadow: none; }
+  .cta-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14.5px; color: var(--muted); margin-top: 16px; }
+  .cta-meta span::before { content: "✓ "; color: var(--navy); font-weight: 700; }
 
-  .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-  .section { padding: 56px 0; }
-  .section-page { background: var(--page); }
-  .section-white { background: var(--white); }
-  .section-sky { background: var(--sky-light); }
-
-  .label {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--navy);
-    margin: 0 0 8px;
-  }
-
-  .section-head {
-    max-width: 720px;
-    margin: 0 auto 36px;
-    text-align: center;
-  }
-  .section-head h2 {
-    font-size: clamp(30px, 3.8vw, 42px);
-    line-height: 1.15;
-  }
-  .section-head p {
-    margin: 12px 0 0;
-    font-size: 18px;
-    color: var(--muted);
-  }
-
-  /* Buttons (Bougainvillea only) */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background: var(--cta);
-    color: #FFFFFF;
-    text-decoration: none;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 17px;
-    font-weight: 700;
-    padding: 16px 32px;
-    border-radius: 10px;
-    transition: background 0.15s ease, transform 0.15s ease;
-  }
-  .btn:hover { background: var(--cta-hover); transform: translateY(-1px); }
-  .btn-sm { font-size: 15px; padding: 10px 20px; border-radius: 8px; }
-  .btn-full { width: 100%; }
-
-  /* Top notice */
-  .notice {
-    background: var(--navy);
-    color: var(--sky-light);
-    text-align: center;
-    font-size: 14.5px;
-    padding: 10px 16px;
-  }
-  .notice strong { color: #FFFFFF; }
+  /* Deadline bar */
+  .deadline { position: sticky; top: 0; z-index: 45; background: var(--navy-deep); color: #FFF; text-align: center; font-size: 15px; padding: 10px 16px; }
+  .deadline strong { color: var(--sky); }
+  .deadline .timer { font-variant-numeric: tabular-nums; font-weight: 700; margin-left: 6px; }
 
   /* Nav */
-  .nav-wrap {
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: rgba(251, 247, 241, 0.96);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
-  }
-  .nav {
-    max-width: 1120px;
-    margin: 0 auto;
-    padding: 12px 24px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-  }
-  .brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 800;
-    font-size: 17px;
-    color: var(--navy);
-  }
-  .brand img {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    object-fit: cover;
-  }
-  .nav-links {
-    display: flex;
-    gap: 28px;
-    font-size: 15.5px;
-    font-weight: 600;
-    color: var(--navy);
-  }
-  .nav-links a { text-decoration: none; }
-  .nav-links a:hover { opacity: 0.72; }
+  .nav { position: sticky; top: 44px; z-index: 40; background: rgba(251, 247, 241, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .nav img { height: 44px; width: auto; }
 
   /* Hero */
-  .hero {
-    background: var(--page);
-    padding: 44px 0 56px;
-    border-bottom: 1px solid var(--line);
-  }
-  .hero-grid {
-    display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: 44px;
-    align-items: center;
-  }
-  .hero h1 {
-    font-size: clamp(38px, 4.8vw, 56px);
-    line-height: 1.08;
-    margin-bottom: 18px;
-  }
-  .hero-lead {
-    font-size: 19px;
-    color: var(--text);
-    margin: 0 0 26px;
-    line-height: 1.5;
-  }
-  .hero-cta-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 18px;
-  }
-  .hero-price {
-    font-size: 15px;
-    color: var(--muted);
-    line-height: 1.35;
-  }
-  .hero-price strong {
-    color: var(--navy);
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 24px;
-    font-weight: 800;
-  }
-  .hero-price s {
-    font-size: 17px;
-    color: var(--muted);
-    margin-right: 6px;
-  }
-  .hero-checks {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 20px;
-    margin-top: 22px;
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--navy);
-  }
-  .hero-checks span::before {
-    content: "✓ ";
-    color: var(--sky);
-    font-weight: 800;
-  }
+  .hero { padding: 64px 0 88px; background: radial-gradient(1200px 520px at 85% 20%, var(--sky-light), transparent 70%); }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 56px; align-items: center; }
+  .pre { font-size: 15px; font-weight: 600; color: var(--navy); background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 7px 16px; display: inline-block; margin-bottom: 22px; }
+  .hero h1 { font-size: clamp(40px, 5.2vw, 64px); line-height: 1.04; margin-bottom: 22px; }
+  .hero .lead { font-size: 20px; color: var(--text); margin-bottom: 30px; max-width: 560px; }
+  .rating { display: flex; align-items: center; gap: 12px; margin-top: 26px; font-size: 15px; color: var(--muted); }
+  .stars { color: var(--star); letter-spacing: 2px; font-size: 18px; }
+  .rating strong { color: var(--navy); }
 
-  /* Hero media */
-  .hero-media {
-    position: relative;
-    border-radius: var(--radius);
-    overflow: hidden;
-    aspect-ratio: 4 / 4.6;
-    background: var(--navy);
-    box-shadow: 0 18px 40px rgba(13, 63, 90, 0.16);
-  }
-  .hero-media > img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 55% 50%;
-  }
-  .play-trigger {
-    position: absolute;
-    left: 16px;
-    bottom: 16px;
-    right: 16px;
-    background: rgba(255, 255, 255, 0.96);
-    border: none;
-    border-radius: 10px;
-    padding: 12px 16px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    cursor: pointer;
-    text-align: left;
-    font-family: inherit;
-    color: var(--navy);
-  }
-  .play-icon {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background: var(--navy);
-    color: #FFFFFF;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex: none;
-  }
-  .play-trigger span { font-size: 14.5px; line-height: 1.3; }
-  .play-trigger strong { display: block; font-weight: 700; }
+  .mock { position: relative; height: 520px; }
+  .laptop { position: absolute; right: 0; top: 30px; width: 92%; background: #1B2A33; border-radius: 16px 16px 6px 6px; padding: 10px 10px 18px; box-shadow: 0 40px 80px rgba(13, 63, 90, 0.28); }
+  .laptop .screen { border-radius: 8px; overflow: hidden; background: var(--white); aspect-ratio: 16 / 10; }
+  .laptop .screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  .laptop::after { content: ""; position: absolute; left: -5%; right: -5%; bottom: -14px; height: 14px; background: #2B3B45; border-radius: 0 0 14px 14px; }
+  .book { position: absolute; left: 0; bottom: 0; width: 46%; border-radius: 6px; box-shadow: 0 30px 60px rgba(8, 44, 64, 0.38); transform: rotate(-5deg); }
 
-  /* Trust bar */
-  .trust-bar {
-    background: var(--navy);
-    color: var(--sky-light);
-    padding: 20px 0;
-  }
-  .trust-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 16px;
-    text-align: center;
-    font-size: 15px;
-  }
-  .trust-grid strong {
-    display: block;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 22px;
-    font-weight: 800;
-    color: var(--sky);
-  }
+  /* Proof bar */
+  .proof { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 28px 0; }
+  .proof .wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+  .proof strong { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 28px; font-weight: 800; color: var(--navy); line-height: 1.1; }
+  .proof span { font-size: 14.5px; color: var(--muted); }
 
-  /* What you get (compact cards) */
-  .cards-3 {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-  .product-card {
-    background: var(--white);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-  }
-  .product-img {
-    height: 168px;
-    background: var(--page);
-    border-bottom: 1px solid var(--line);
-    padding: 14px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .product-img img {
-    max-width: 100%;
-    max-height: 100%;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-    border-radius: 6px;
-    box-shadow: 0 4px 14px rgba(13, 63, 90, 0.14);
-  }
-  .product-body {
-    padding: 20px 22px 22px;
-    flex: 1;
-  }
-  .product-body h3 {
-    font-size: 20px;
-    line-height: 1.25;
-    margin-bottom: 8px;
-  }
-  .product-body p {
-    margin: 0;
-    font-size: 15.5px;
-    line-height: 1.5;
-    color: var(--muted);
-  }
-  .center-cta {
-    margin-top: 28px;
-    text-align: center;
-  }
+  /* Problem */
+  .problem { background: var(--page); }
+  .pains { list-style: none; padding: 0; margin: 32px 0; display: grid; gap: 14px; }
+  .pains li { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; display: flex; gap: 14px; align-items: flex-start; font-size: 17.5px; }
+  .pains li::before { content: "✕"; color: var(--cta); font-weight: 800; flex: none; }
+  .costs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 40px; }
+  .cost { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; }
+  .cost .m { font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cta); margin-bottom: 8px; }
+  .cost h3 { font-size: 19px; line-height: 1.3; margin-bottom: 14px; }
+  .cost .price { margin-top: auto; background: var(--navy); color: #FFF; border-radius: 10px; padding: 12px 14px; font-size: 14.5px; line-height: 1.4; }
+  .cost .price b { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 22px; color: var(--sky); }
+  .source { font-size: 13.5px; color: var(--muted); margin-top: 14px; }
 
-  /* Gallery */
-  .gallery {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 14px;
-  }
-  .gallery img {
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
-    border-radius: 10px;
-  }
+  /* Story */
+  .story { background: var(--white); }
+  .story-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; align-items: start; }
+  .story-photo { position: sticky; top: 136px; }
+  .story-photo img.main { border-radius: var(--radius); width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 70%; }
+  .story-photo .badge { display: flex; align-items: center; gap: 12px; background: var(--page); border-radius: 12px; padding: 12px 14px; margin-top: 14px; font-size: 14.5px; color: var(--muted); }
+  .story-photo .badge img { width: 48px; height: 48px; }
+  .story p { font-size: 18.5px; }
+  .story .hand { font-family: 'Caveat', cursive; font-size: 34px; color: var(--navy); margin-top: 10px; }
+  .timeline-mini { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 0 24px; }
+  .timeline-mini span { background: var(--sky-light); color: var(--navy); font-weight: 600; font-size: 14px; border-radius: 999px; padding: 6px 14px; }
 
-  /* Before / After */
-  .compare {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    max-width: 980px;
-    margin: 0 auto;
-  }
-  .compare-col {
-    background: var(--white);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 32px;
-  }
-  .compare-col.highlight {
-    background: var(--navy);
-    border-color: var(--navy);
-    color: #FFFFFF;
-  }
-  .compare-col.highlight .label { color: var(--sky); }
-  .compare-col ul {
-    list-style: none;
-    padding: 0;
-    margin: 18px 0 0;
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    font-size: 17px;
-  }
-  .compare-col li {
-    display: flex;
-    gap: 10px;
-    align-items: baseline;
-  }
-  .compare-col:not(.highlight) ul { color: var(--muted); }
-  .mark-no { color: #94A8B5; font-weight: 700; flex: none; }
-  .mark-yes { color: var(--sky); font-weight: 800; flex: none; }
+  /* Stack */
+  .stack { background: var(--sky-light); }
+  .stack-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; margin-bottom: 56px; }
+  .stack-intro img { border-radius: 14px; box-shadow: 0 24px 50px rgba(13, 63, 90, 0.18); }
+  .item { display: grid; grid-template-columns: 300px 1fr; gap: 32px; align-items: center; background: var(--white); border-radius: var(--radius); padding: 22px; margin-bottom: 18px; }
+  .item img { border-radius: 10px; border: 1px solid var(--line); width: 100%; height: 200px; object-fit: contain; background: var(--page); }
+  .item .tag { display: inline-block; font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cta); margin-bottom: 6px; }
+  .item h3 { font-size: 24px; margin-bottom: 8px; }
+  .item p { font-size: 16.5px; color: var(--muted); margin-bottom: 10px; }
+  .item ul { margin: 0; padding-left: 20px; font-size: 16px; color: var(--text); }
+  .item ul li { margin-bottom: 4px; }
+
+  /* Steps */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 44px; }
+  .step { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+  .step .n { display: inline-flex; width: 44px; height: 44px; border-radius: 50%; background: var(--navy); color: #FFF; font-weight: 800; align-items: center; justify-content: center; margin-bottom: 14px; font-family: 'Plus Jakarta Sans', sans-serif; }
+  .step h3 { font-size: 20px; margin-bottom: 6px; }
+  .step p { font-size: 16px; color: var(--muted); margin: 0; }
 
   /* Reviews */
-  .review-card {
-    margin: 0;
-    background: var(--white);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 26px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 20px;
-  }
-  .stars {
-    color: var(--star);
-    font-size: 18px;
-    letter-spacing: 2px;
-    margin-bottom: 10px;
-  }
-  .review-card blockquote {
-    margin: 0;
-    font-size: 16.5px;
-    line-height: 1.55;
-    color: var(--text);
-  }
-  .review-card figcaption {
-    font-size: 15px;
-    color: var(--muted);
-    border-top: 1px solid var(--line);
-    padding-top: 14px;
-  }
-  .review-card figcaption strong {
-    display: block;
-    color: var(--navy);
-    font-size: 16px;
-    font-weight: 700;
-  }
+  .reviews { background: var(--navy); }
+  .reviews h2, .reviews .eyebrow { color: #FFF; }
+  .reviews .eyebrow { color: var(--sky); }
+  .review-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 44px; }
+  .review { margin: 0; background: var(--white); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
+  .review blockquote { margin: 10px 0 0; font-size: 17px; line-height: 1.55; }
+  .review figcaption { font-size: 14.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 12px; }
+  .review figcaption strong { color: var(--navy); display: block; font-size: 16px; }
 
-  /* About */
-  .about-grid {
-    display: grid;
-    grid-template-columns: 240px 1fr;
-    gap: 40px;
-    align-items: center;
-    max-width: 900px;
-    margin: 0 auto;
-  }
-  .about-grid img {
-    width: 100%;
-    max-width: 240px;
-    margin: 0 auto;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    border-radius: 50%;
-  }
-  .about-copy h2 {
-    font-size: clamp(28px, 3.4vw, 38px);
-    line-height: 1.15;
-    margin-bottom: 16px;
-  }
-  .about-copy p {
-    font-size: 18px;
-    color: var(--text);
-    margin: 0 0 14px;
-  }
+  /* Fit */
+  .fit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 40px; }
+  .fit { border-radius: var(--radius); padding: 30px; }
+  .fit.yes { background: var(--white); border: 2px solid var(--navy); }
+  .fit.no { background: var(--sand-light); }
+  .fit h3 { font-size: 22px; margin-bottom: 14px; }
+  .fit ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; font-size: 17px; }
+  .fit.yes li::before { content: "✓  "; color: var(--navy); font-weight: 800; }
+  .fit.no li::before { content: "✕  "; color: var(--muted); font-weight: 800; }
 
   /* Offer */
-  .offer-card {
-    max-width: 920px;
-    margin: 0 auto;
-    background: var(--white);
-    border: 2px solid var(--navy);
-    border-radius: 16px;
-    display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
-    overflow: hidden;
-  }
-  .offer-left { padding: 36px; }
-  .offer-left h2 { font-size: 28px; line-height: 1.2; margin-bottom: 18px; }
-  .offer-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    font-size: 16.5px;
-  }
-  .offer-list li::before {
-    content: "✓ ";
-    color: var(--sky);
-    font-weight: 800;
-    margin-right: 4px;
-  }
-  .offer-right {
-    background: var(--navy);
-    color: #FFFFFF;
-    padding: 36px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .offer-right .label { color: var(--sky); }
-  .offer-price-row { display: flex; align-items: baseline; gap: 12px; margin: 6px 0; }
-  .offer-price-old { font-size: 24px; color: var(--sky); opacity: 0.7; text-decoration: line-through; }
-  .offer-price { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 54px; font-weight: 800; line-height: 1; }
-  .offer-note { font-size: 15px; color: var(--sky-light); margin: 4px 0 22px; }
-  .offer-guarantee {
-    margin-top: 18px;
-    padding-top: 16px;
-    border-top: 1px solid rgba(134, 201, 227, 0.25);
-    font-size: 14.5px;
-    color: var(--sky-light);
-    line-height: 1.45;
-  }
-  .offer-guarantee strong { color: #FFFFFF; }
+  .offer { background: var(--page); }
+  .offer-box { max-width: 860px; margin: 0 auto; background: var(--white); border: 3px solid var(--navy); border-radius: 22px; overflow: hidden; box-shadow: 0 30px 70px rgba(13, 63, 90, 0.16); }
+  .offer-top { background: var(--navy); color: #FFF; text-align: center; padding: 18px; font-weight: 700; font-size: 16px; }
+  .offer-top .timer { color: var(--sky); font-variant-numeric: tabular-nums; }
+  .offer-body { padding: 40px 44px 44px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
+  .offer-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; font-size: 16.5px; }
+  .offer-list li { display: flex; gap: 12px; }
+  .offer-list li::before { content: "✓"; flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--sky-light); color: var(--navy); font-weight: 800; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; margin-top: 2px; }
+  .price-col { text-align: center; }
+  .price-col img { width: 150px; margin: 0 auto 18px; border-radius: 6px; transform: rotate(-3deg); box-shadow: 0 16px 34px rgba(13, 63, 90, 0.25); }
+  .was { font-size: 20px; color: var(--muted); text-decoration: line-through; }
+  .now { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 72px; font-weight: 800; color: var(--navy); line-height: 1; margin: 4px 0; }
+  .price-note { font-size: 15px; color: var(--muted); margin-bottom: 20px; }
+  .price-col .btn { width: 100%; }
+  .pay { font-size: 13.5px; color: var(--muted); margin-top: 12px; }
+
+  /* Guarantee */
+  .guarantee { display: flex; gap: 28px; align-items: center; max-width: 860px; margin: 40px auto 0; background: var(--white); border: 1px dashed var(--sand); border-radius: var(--radius); padding: 28px 32px; }
+  .seal { flex: none; width: 110px; height: 110px; border-radius: 50%; background: var(--sand-light); border: 3px solid var(--sand); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; font-family: 'Plus Jakarta Sans', sans-serif; color: var(--navy); line-height: 1; }
+  .seal b { font-size: 36px; font-weight: 800; }
+  .seal span { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 4px; }
+  .guarantee h3 { font-size: 22px; margin-bottom: 6px; }
+  .guarantee p { margin: 0; font-size: 16.5px; color: var(--muted); }
 
   /* FAQ */
-  .faq-wrap { max-width: 760px; margin: 0 auto; }
-  details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+  .faq { background: var(--white); }
+  details { border-bottom: 1px solid var(--line); padding: 20px 0; }
   details:first-of-type { border-top: 1px solid var(--line); }
-  details summary {
-    cursor: pointer;
-    list-style: none;
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--navy);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-  }
-  details summary::-webkit-details-marker { display: none; }
-  details summary::after { content: "+"; font-size: 22px; font-weight: 600; color: var(--navy); }
-  details[open] summary::after { content: "-"; }
-  details p { margin: 10px 0 0; font-size: 16.5px; color: var(--muted); }
+  summary { cursor: pointer; list-style: none; font-weight: 700; font-size: 18px; color: var(--navy); display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-size: 24px; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p { margin: 12px 0 0; font-size: 16.5px; color: var(--muted); }
 
-  /* Footer */
-  footer {
-    background: var(--navy);
-    color: var(--sky-light);
-    padding: 36px 0 48px;
-    font-size: 15px;
-  }
-  .footer-inner {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 18px;
-  }
-  .footer-links {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-  }
-  .footer-links a {
-    color: #FFFFFF;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-  }
-  .footer-links a:hover { color: var(--sky); }
-  .social-links {
-    display: inline-flex;
-    align-items: center;
-    gap: 14px;
-    padding-right: 20px;
-    border-right: 1px solid rgba(134, 201, 227, 0.3);
-  }
+  /* Final */
+  .final { background: linear-gradient(rgba(8, 44, 64, 0.78), rgba(8, 44, 64, 0.86)), url('images/family-beach.jpg') center 60% / cover; color: #FFF; text-align: center; padding: 110px 0; }
+  .final h2 { color: #FFF; max-width: 760px; margin: 0 auto 18px; }
+  .final p { font-size: 19px; color: #E3EEF3; max-width: 620px; margin: 0 auto 32px; }
+  .ps { max-width: 760px; margin: 0 auto; padding: 72px 24px; font-size: 18px; }
+  .ps strong { color: var(--navy); }
 
-  /* Mobile */
-  @media (max-width: 860px) {
-    .nav-links { display: none; }
-    .section { padding: 44px 0; }
-    .hero { padding: 32px 0 44px; }
-    .hero-grid,
-    .cards-3,
-    .compare,
-    .about-grid,
-    .offer-card { grid-template-columns: 1fr; gap: 24px; }
-    .trust-grid,
-    .gallery { grid-template-columns: 1fr 1fr; }
-    .gallery img { height: 190px; }
-    .offer-left, .offer-right { padding: 28px 22px; }
+  footer { background: var(--navy-deep); color: #C9DCE6; padding: 40px 0 56px; font-size: 14.5px; }
+  footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+  footer img { height: 46px; width: auto; }
+  footer a { color: #FFF; text-decoration: none; margin-left: 18px; }
+
+  .mobile-cta { display: none; }
+
+  @media (max-width: 920px) {
+    section { padding: 72px 0; }
+    .hero { padding: 40px 0 64px; }
+    .hero-grid, .story-grid, .stack-intro, .offer-body, .fit-grid { grid-template-columns: 1fr; gap: 36px; }
+    .mock { height: 380px; }
+    .story-photo { position: static; }
+    .proof .wrap, .costs { grid-template-columns: 1fr 1fr; }
+    .item { grid-template-columns: 1fr; gap: 18px; }
+    .steps, .review-grid { grid-template-columns: 1fr; }
+    .offer-body { padding: 28px 22px 32px; }
+    .guarantee { flex-direction: column; text-align: center; }
+    .nav .btn-sm { display: none; }
+    .mobile-cta { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 14px; background: rgba(251, 247, 241, 0.97); border-top: 1px solid var(--line); }
+    .mobile-cta .btn { width: 100%; padding: 14px; font-size: 17px; }
+    body { padding-bottom: 84px; }
   }
 </style>
 </head>
 <body>
 
-<div class="notice">
-  <strong>Half-price offer until New Year's:</strong> Now €29 (regularly €59) · 2027 edition · Instant dashboard access
+<div class="deadline" id="deadline">
+  <strong>New Year offer:</strong> the full Blueprint for €29 instead of €59. Ends in <span class="timer" data-timer>--</span>
 </div>
 
-<header class="nav-wrap">
-  <nav class="nav" aria-label="Main">
-    <a href="#top" class="brand">
-      <img src="images/hanna-tobias.png" alt="Hanna &amp; Tobias Thor">
-      <span>ThorTheSwedes</span>
-    </a>
-    <div class="nav-links">
-      <a href="#get">What's inside</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#about">About us</a>
-      <a href="#faq">FAQ</a>
-    </div>
-    <a href="#offer" class="btn btn-sm">Get it · €29</a>
-  </nav>
+<header class="nav">
+  <div class="wrap">
+    <a href="#top"><img src="images/logo-color.png" alt="Thortheswedes"></a>
+    <a href="#offer" class="btn btn-sm">Get the Blueprint · €29</a>
+  </div>
 </header>
 
-<section id="top" class="hero">
-  <div class="container hero-grid">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
     <div>
-      <p class="label">Ultimate Relocation Blueprint · 2027 edition</p>
-      <h1>Move your family to Spain with a clear plan.</h1>
-      <p class="hero-lead">Your private relocation dashboard with our step-by-step guide, interactive checklists and planning tools. Made by a Swedish family who did it with two kids.</p>
-      <div class="hero-cta-row">
-        <a href="#offer" class="btn">Get the Blueprint · €29 →</a>
-        <div class="hero-price">
-          <s>€59</s> <strong>€29</strong><br>
-          Half price until New Year's
-        </div>
-      </div>
-      <div class="hero-checks">
-        <span>104-page guide</span>
-        <span>Interactive tools &amp; checklists</span>
-        <span>Private dashboard access</span>
-        <span>14-day money-back promise</span>
+      <span class="eyebrow">For families planning a move to Spain</span>
+      <h1>Move your family to Spain <span class="mark">without the costly mistakes</span> most families make.</h1>
+      <p class="lead">The Ultimate Relocation Blueprint is the private dashboard we built after our own move: the step-by-step guide, 5 planning tools, 4 bonus resources and our trusted contacts. Everything in the right order, so you know exactly what to do next.</p>
+      <a href="#offer" class="btn">Get the Blueprint · €29<small>Instant access · 14-day money-back promise</small></a>
+      <div class="cta-meta"><span>One-time payment</span><span>€59 from 1 January</span></div>
+      <div class="rating">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <span><strong>5-star reviews</strong> from families moving from the UK, US and Europe</span>
       </div>
     </div>
-
-    <div class="hero-media">
-      <img src="images/family-beach.jpg" alt="Hanna and Tobias with their kids on the beach in Spain">
-      <button type="button" class="play-trigger" aria-label="Play 60-second welcome video">
-        <span class="play-icon">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-        </span>
-        <span><strong>Hi, we're Hanna &amp; Tobias</strong>Watch our 60-second welcome</span>
-      </button>
+    <div class="mock" aria-hidden="true">
+      <div class="laptop"><div class="screen"><img src="images/dash-welcome.jpg" alt=""></div></div>
+      <img class="book" src="images/cover.jpg" alt="">
     </div>
   </div>
 </section>
 
-<div class="trust-bar">
-  <div class="container trust-grid">
-    <div><strong>70+</strong>families have used it</div>
-    <div><strong>80,000+</strong>follow our family</div>
-    <div><strong>EU, UK, US</strong>routes covered</div>
-    <div><strong>Dec 2026</strong>latest update</div>
+<!-- PROOF BAR -->
+<div class="proof">
+  <div class="wrap">
+    <div><strong>80,000+</strong><span>follow our family's move</span></div>
+    <div><strong>70+</strong><span>families using the Blueprint</span></div>
+    <div><strong>EU, UK, US</strong><span>routes explained</span></div>
+    <div><strong>2027</strong><span>edition, updated Dec 2026</span></div>
   </div>
 </div>
 
-<section id="get" class="section section-white">
-  <div class="container">
-    <div class="section-head">
-      <p class="label">What you get</p>
-      <h2>Save months of research and thousands in mistakes.</h2>
-      <p>Everything lives inside your private relocation dashboard. Plan your move in a weekend instead of paying €1,000+ to relocation consultants.</p>
+<!-- MISTAKES -->
+<section class="problem">
+  <div class="wrap">
+    <div class="center narrow" style="padding: 0;">
+      <span class="eyebrow">The expensive part</span>
+      <h2>4 mistakes that cost families thousands.</h2>
+      <p style="margin-top: 16px; font-size: 19px; color: var(--muted);">In Spain, the order of things is everything. These are the mistakes we see most often, and the Blueprint shows you how to avoid every one.</p>
     </div>
-
-    <div class="cards-3">
-      <div class="product-card">
-        <div class="product-img">
-          <img src="images/cover.jpg" alt="Ultimate Relocation Blueprint guide cover">
-        </div>
-        <div class="product-body">
-          <h3>104-page Step-by-Step Guide</h3>
-          <p>Skip 100+ hours of conflicting Facebook advice. Visas, NIE, schools, healthcare and renting, in the exact order things happen.</p>
-        </div>
-      </div>
-
-      <div class="product-card">
-        <div class="product-img">
-          <img src="images/tool-budget.jpg" alt="The Spain Budget Reality Check tool">
-        </div>
-        <div class="product-body">
-          <h3>Interactive Tools &amp; Checklists</h3>
-          <p>Calculate your real monthly costs and upfront cash, and work through our interactive online checklists before you sign anything.</p>
-        </div>
-      </div>
-
-      <div class="product-card">
-        <div class="product-img">
-          <img src="images/tool-timeline.jpg" alt="Step-by-Step Relocation Timeline">
-        </div>
-        <div class="product-body">
-          <h3>Family Move Plan &amp; Contacts</h3>
-          <p>Your 12-month timeline on one page, plus our vetted legal, property and moving partners with discounts that easily cover the €29.</p>
-        </div>
-      </div>
+    <div class="costs">
+      <div class="cost"><span class="m">Mistake 1</span><h3>Signing a rental before you know the area</h3><div class="price"><b>€2,500–3,000</b>in first rent and deposit, tied up in the wrong place</div></div>
+      <div class="cost"><span class="m">Mistake 2</span><h3>Using the wrong agent</h3><div class="price"><b>€1,000–2,000</b>in agency fees, some even for a renewal</div></div>
+      <div class="cost"><span class="m">Mistake 3</span><h3>Bringing your car from home</h3><div class="price"><b>€600–1,500</b>to register it in Spain. Our own most expensive mistake</div></div>
+      <div class="cost"><span class="m">Mistake 4</span><h3>Documents without a sworn translation</h3><div class="price"><b>Weeks lost</b>and a new appointment. It happened to us at our NIE</div></div>
     </div>
-
-    <div class="center-cta">
-      <a href="#offer" class="btn">Get the Blueprint · €29 →</a>
-    </div>
+    <div class="center" style="margin-top: 40px;"><a href="https://buy.stripe.com/4gMcN5cum4Vd3o637i8EM04" class="btn">Get the Blueprint · €29<small>Instant access · 14-day money-back promise</small></a></div>
   </div>
 </section>
 
-<section class="section section-page">
-  <div class="container">
-    <div class="section-head">
-      <p class="label">Everyday life</p>
-      <h2>The life you're planning for.</h2>
-      <p>Sunny school runs, beach afternoons in December and dinner outside. This is our everyday life now, and the Blueprint is how we'd get here again.</p>
-    </div>
-    <div class="gallery">
-      <img src="images/family-beach.jpg" alt="Sunset on the beach" style="object-position: 60% 50%">
-      <img src="images/picnic.jpg" alt="Beach picnic in winter">
-      <img src="images/oldtown.jpg" alt="Spanish village">
-      <img src="images/mountains.jpg" alt="Mountains above Benahavís">
-    </div>
-  </div>
-</section>
-
-<section class="section section-white">
-  <div class="container">
-    <div class="section-head">
-      <h2>From overwhelmed to organised.</h2>
-    </div>
-    <div class="compare">
-      <div class="compare-col">
-        <p class="label" style="color: var(--muted);">Without a plan</p>
-        <ul>
-          <li><span class="mark-no">×</span><span>Fifty tabs open and no idea what comes first</span></li>
-          <li><span class="mark-no">×</span><span>A budget that leaves out deposits, insurance and the first months</span></li>
-          <li><span class="mark-no">×</span><span>Choosing an area because it looked nice on holiday</span></li>
-          <li><span class="mark-no">×</span><span>Paperwork done in the wrong order, then done again</span></li>
-        </ul>
+<!-- STACK -->
+<section class="stack" id="inside">
+  <div class="wrap">
+    <div class="stack-intro">
+      <div>
+        <span class="eyebrow">Introducing</span>
+        <h2>The Ultimate Relocation Blueprint</h2>
+        <p style="margin-top: 18px; margin-bottom: 26px; font-size: 19px;">A private online dashboard with everything your family needs to plan the move: what to read, what to fill in, and who to call. Open it on your phone or laptop and come back to it at every stage.</p>
+        <a href="https://buy.stripe.com/4gMcN5cum4Vd3o637i8EM04" class="btn">Get the Blueprint · €29<small>Instant access · 14-day money-back promise</small></a>
       </div>
-      <div class="compare-col highlight">
-        <p class="label">With the Blueprint</p>
+      <img src="images/dash-welcome.jpg" alt="The welcome page of the Blueprint dashboard">
+    </div>
+
+    <h2 class="center" style="font-size: clamp(28px, 3.4vw, 38px); margin-bottom: 32px;">Here's everything you get</h2>
+
+    <div class="item">
+      <img src="images/dash-guide.jpg" alt="The step-by-step guide in the dashboard">
+      <div>
+        <span class="tag">The core</span>
+        <h3>The step-by-step guide</h3>
+        <p>From the first idea to your first weeks in Spain, in the order things actually happen. Read it online or download it.</p>
         <ul>
-          <li><span class="mark-yes">✓</span><span>One guide, in the order things happen</span></li>
-          <li><span class="mark-yes">✓</span><span>Your real monthly budget and the cash you need from day one</span></li>
-          <li><span class="mark-yes">✓</span><span>A shortlist of areas and schools that fit your everyday life</span></li>
-          <li><span class="mark-yes">✓</span><span>NIE, padrón, bank and healthcare, step by step</span></li>
+          <li>Visas, NIE, padrón and residency for EU, UK and US families</li>
+          <li>Choosing between public, concertado and international schools</li>
+          <li>Renting, buying, budget, healthcare and settling in</li>
+          <li>Our own mistakes, so you can skip them</li>
         </ul>
       </div>
     </div>
+
+    <div class="item">
+      <img src="images/dash-tools.jpg" alt="Planning tools in the dashboard">
+      <div>
+        <span class="tag">5 planning tools</span>
+        <h3>Turn the plan into your plan</h3>
+        <p>Fill them in with your own family's numbers and choices.</p>
+        <ul>
+          <li><strong>Setup Cost Calculator:</strong> the cash you need before the first month starts</li>
+          <li><strong>Spain Budget Reality Check:</strong> your monthly costs in Spain compared with today</li>
+          <li><strong>12-Month Master Timeline:</strong> an online planner for what to do and when</li>
+          <li><strong>School Comparison Worksheet</strong> and <strong>Housing Checklist</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="images/dash-bonus.jpg" alt="Bonus resources in the dashboard">
+      <div>
+        <span class="tag">4 bonus resources</span>
+        <h3>Shortcuts for the big decisions</h3>
+        <ul>
+          <li><strong>Spain Move Clarity Map:</strong> score your readiness and see what's missing</li>
+          <li><strong>Spain School Decoder:</strong> the school system explained simply</li>
+          <li><strong>Rental and Buying Cheat Sheet:</strong> the traps to avoid before you sign</li>
+          <li><strong>7 mistakes that cost families their Spain move</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="images/dash-contacts.jpg" alt="Trusted contacts in the dashboard">
+      <div>
+        <span class="tag">Trusted contacts</span>
+        <h3>The people we use ourselves</h3>
+        <p>When you need a professional, you don't have to start from scratch. Legal help, a rental finder and a real estate agent we trust. Booking through us often gives you an exclusive discount and a free first consultation.</p>
+      </div>
+    </div>
+    <div class="center" style="margin-top: 36px;"><a href="https://buy.stripe.com/4gMcN5cum4Vd3o637i8EM04" class="btn">Get the Blueprint · €29<small>Instant access · 14-day money-back promise</small></a></div>
   </div>
 </section>
 
-<section id="reviews" class="section section-sky">
-  <div class="container">
-    <div class="section-head">
-      <p class="label">Reviews</p>
-      <h2>Families who used it.</h2>
-    </div>
-    <div class="cards-3">
-      <figure class="review-card">
+<!-- REVIEWS -->
+<section class="reviews">
+  <div class="wrap center">
+    <span class="eyebrow">Reviews</span>
+    <h2>What families say</h2>
+    <div class="review-grid" style="text-align: left;">
+      <figure class="review">
         <div>
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>“It helped me break down a hugely overwhelming task into something manageable. The timeline gave me a clear sequence to follow. We are mid-planning now and already feeling so much more confident. It really does make a difference to families like ours taking the leap.”</blockquote>
         </div>
         <figcaption><strong>Britta</strong>moving to Barcelona 2026</figcaption>
       </figure>
-      <figure class="review-card">
-        <div>
-          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-          <blockquote>“I’ve purchased your guide few days ago! It is absolutely amazing!! Such an amazing guide in this overwhelming decision 🙈 Thank you so much 🥰”</blockquote>
-        </div>
-        <figcaption><strong>Barborka</strong>moving from the UK</figcaption>
-      </figure>
-      <figure class="review-card">
+      <figure class="review">
         <div>
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>“Seriously impressed! This is no AI-copy, the personal stories and family photos make it feel so authentic. It's an incredibly thorough book that answers questions I didn't even know I had. Worth every cent to avoid those expensive mistakes!”</blockquote>
         </div>
         <figcaption><strong>Oliver</strong>moving from Denmark</figcaption>
       </figure>
+      <figure class="review">
+        <div>
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>“I’ve purchased your guide few days ago! It is absolutely amazing!! Such an amazing guide in this overwhelming decision 🙈 Thank you so much 🥰”</blockquote>
+        </div>
+        <figcaption><strong>Barborka</strong>moving from the UK</figcaption>
+      </figure>
     </div>
+    <div style="margin-top: 40px;"><a href="https://buy.stripe.com/4gMcN5cum4Vd3o637i8EM04" class="btn">Get the Blueprint · €29<small>Instant access · 14-day money-back promise</small></a></div>
   </div>
 </section>
 
-<section id="about" class="section section-white">
-  <div class="container about-grid">
-    <img src="images/hanna-tobias.png" alt="Hanna and Tobias Thor">
-    <div class="about-copy">
-      <p class="label">Who made this</p>
-      <h2>Hi, we're Hanna and Tobias.</h2>
-      <p>We moved from Sweden to the Costa del Sol with our two children and no network here. Clear, practical information for families was hard to find, so we built the guide we wish we'd had.</p>
+<!-- STORY -->
+<section class="story">
+  <div class="wrap story-grid">
+    <div class="story-photo">
+      <img class="main" src="images/family-beach.jpg" alt="Hanna, Tobias and their two children on the beach in Spain">
+      <div class="badge"><img src="images/hanna-tobias.png" alt="">Hanna &amp; Tobias, @thortheswedes</div>
+    </div>
+    <div>
+      <span class="eyebrow">Why we made this</span>
+      <h2>We made the mistakes, so you don't have to.</h2>
+      <div class="timeline-mini" style="margin-top: 22px;"><span>2013 · the dream</span><span>2020 · test month</span><span>2024 · we moved</span></div>
+      <p>In the autumn of 2024 we moved from Sweden to the Costa del Sol with our two children, then 5 and 8. We thought we were prepared.</p>
+      <p>Then our child's birth certificate was rejected at the NIE appointment. Our car shipment nearly fell through weeks before we left. And bringing our Swedish car became our most expensive mistake.</p>
       <p>Our kids have been in both a British international school and a Spanish state school, so we know both sides of the biggest decision you'll make.</p>
+      <p><strong>The Blueprint is everything we learned, in the order you'll need it.</strong></p>
+      <p class="hand">Hanna &amp; Tobias</p>
     </div>
   </div>
 </section>
 
-<section id="offer" class="section section-page">
-  <div class="container">
-    <div class="offer-card">
-      <div class="offer-left">
-        <p class="label">Everything included</p>
-        <h2>Ultimate Relocation Blueprint</h2>
-        <ul class="offer-list">
-          <li>Private relocation dashboard with all resources</li>
-          <li>Start Here quick start &amp; 104-page guide (2027 edition)</li>
-          <li>Interactive online checklists and budget calculators</li>
-          <li>Your Family Move Plan and Master Timeline</li>
-          <li>Trusted Contacts with partner discounts</li>
-          <li>Free updates to the 2027 edition</li>
+<!-- HOW IT WORKS -->
+<section>
+  <div class="wrap center">
+    <span class="eyebrow">How it works</span>
+    <h2>Start planning tonight.</h2>
+    <div class="steps" style="text-align: left;">
+      <div class="step"><span class="n">1</span><h3>Get instant access</h3><p>Pay securely and your dashboard opens straight away. No waiting, no shipping.</p></div>
+      <div class="step"><span class="n">2</span><h3>Follow the order</h3><p>Skim the guide, then open the 12-Month Master Timeline. It tells you what to do first.</p></div>
+      <div class="step"><span class="n">3</span><h3>Make it yours</h3><p>Fill in the calculators and worksheets with your own numbers, and move forward with a plan.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FIT -->
+<section>
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Is it right for you</span><h2>Made for families who want to do this properly.</h2></div>
+    <div class="fit-grid">
+      <div class="fit yes">
+        <h3>The Blueprint is for you if</h3>
+        <ul>
+          <li>You're planning a move to Spain with children in the next 3 to 18 months</li>
+          <li>You're moving from the EU, the UK, the US or anywhere else</li>
+          <li>You want to plan it yourselves, with a clear order and real numbers</li>
+          <li>You'd rather prepare calmly than fix mistakes later</li>
         </ul>
       </div>
-      <div class="offer-right">
-        <p class="label">Launch offer until New Year's</p>
-        <div class="offer-price-row">
-          <span class="offer-price-old">€59</span>
-          <span class="offer-price">€29</span>
-        </div>
-        <p class="offer-note">One-time payment · Instant dashboard access</p>
-        <a href="https://buy.stripe.com/4gMcN5cum4Vd3o637i8EM04" class="btn btn-full">Get the Blueprint · €29 →</a>
-        <p class="offer-guarantee"><strong>14-day money-back promise.</strong> If it doesn't help your family plan the move, email us and we'll refund you.</p>
+      <div class="fit no">
+        <h3>It's not for you if</h3>
+        <ul>
+          <li>You want someone else to handle the whole move for you</li>
+          <li>You need legal advice for your specific case (we'll point you to our legal contact)</li>
+          <li>You've already moved and settled in</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section id="faq" class="section section-white">
-  <div class="container faq-wrap">
-    <div class="section-head">
-      <h2>Questions</h2>
+<!-- OFFER -->
+<section class="offer">
+  <div class="wrap">
+    <div class="center" style="margin-bottom: 40px;"><span class="eyebrow">Your New Year offer</span><h2>Everything for €29, until 31 December.</h2></div>
+    <div class="offer-box" id="offer">
+      <div class="offer-top">Half price ends in <span class="timer" data-timer>--</span></div>
+      <div class="offer-body">
+        <ul class="offer-list">
+          <li>Private online dashboard, yours to keep</li>
+          <li>The complete step-by-step guide, online and as a download</li>
+          <li>Setup Cost Calculator and Spain Budget Reality Check</li>
+          <li>12-Month Master Timeline, online planner and download</li>
+          <li>School Comparison Worksheet and Housing Checklist</li>
+          <li>4 bonus resources: Clarity Map, School Decoder, Rental and Buying Cheat Sheet, 7 costly mistakes</li>
+          <li>Trusted legal, rental and property contacts, often with a discount</li>
+          <li>Updates to the 2027 edition at no extra cost</li>
+        </ul>
+        <div class="price-col">
+          <img src="images/cover.jpg" alt="Ultimate Relocation Blueprint">
+          <div class="was">€59</div>
+          <div class="now">€29</div>
+          <div class="price-note">One-time payment · Instant access</div>
+          <a href="https://buy.stripe.com/4gMcN5cum4Vd3o637i8EM04" class="btn">Get the Blueprint · €29<small>Instant access · 14-day money-back promise</small></a>
+          <div class="pay">Secure payment by card via Stripe</div>
+        </div>
+      </div>
     </div>
-    <details>
-      <summary>Does it work if we're moving from the UK or the US?</summary>
-      <p>Yes. It covers EU, UK and US families, with the paperwork route for each, and points you to the official sources and the legal partner we trust for your own case.</p>
-    </details>
-    <details>
-      <summary>Is it only about the Costa del Sol?</summary>
-      <p>The process, budget and school system apply across Spain. Our area examples come mostly from the coast where we live.</p>
-    </details>
-    <details>
-      <summary>Is it up to date?</summary>
-      <p>This is the 2027 edition, updated in December 2026. When something important changes, you get the new version at no extra cost.</p>
-    </details>
-    <details>
-      <summary>Is this legal advice?</summary>
-      <p>No. It's what we've learned from our own move and from talking with many families. For your specific case, we'll connect you with the legal partner we use.</p>
-    </details>
-    <details>
-      <summary>What if it isn't right for us?</summary>
-      <p>Email us within 14 days of buying and we'll refund you.</p>
-    </details>
+    <div class="guarantee">
+      <div class="seal"><b>14</b><span>day promise</span></div>
+      <div>
+        <h3>Try it for 14 days. If it doesn't help, it's free.</h3>
+        <p>Open the dashboard, read the guide and use the tools. If you don't feel clearer about your move, email us within 14 days and we'll refund you in full. No forms, no awkward questions.</p>
+      </div>
+    </div>
   </div>
 </section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="narrow">
+    <div class="center" style="margin-bottom: 32px;"><span class="eyebrow">Questions</span><h2>Before you decide</h2></div>
+    <details><summary>How do I get access?</summary><p>Straight after payment you'll see your access details on screen. Everything opens in your private online dashboard on your phone, tablet or laptop, and you can download the guide and worksheets too.</p></details>
+    <details><summary>We haven't decided when or where yet. Is it too early?</summary><p>That's the best time to start. The timeline begins 12 months before the move, with choosing an area, planning your income and looking at schools.</p></details>
+    <details><summary>Does it work if we're moving from the UK or the US?</summary><p>Yes. The Blueprint covers EU, UK and US families, with the visa and residency route for each, and points you to the official sources and the legal contact we trust for your own case.</p></details>
+    <details><summary>Is it only about the Costa del Sol?</summary><p>No. The process, the budget and the school system apply across Spain. Our cost examples and area tips come mostly from the coast, where we live.</p></details>
+    <details><summary>Is it a one-time payment?</summary><p>Yes. You pay once and the dashboard is yours, including updates to the 2027 edition.</p></details>
+    <details><summary>Is this legal advice?</summary><p>No. It's what we've learned from our own move and from talking with many families. Rules can change and vary by region, so for your specific case we'll connect you with the legal contact we use.</p></details>
+    <details><summary>What if it isn't right for us?</summary><p>Email us within 14 days of buying and we'll refund you in full.</p></details>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <h2>Your move to Spain can start with a clear plan this week.</h2>
+    <p>The sunny school runs, the dinners outside, the slower rhythm. It all starts with knowing your next step.</p>
+    <a href="https://buy.stripe.com/4gMcN5cum4Vd3o637i8EM04" class="btn">Get the Blueprint · €29<small>Instant access · 14-day money-back promise</small></a>
+  </div>
+</section>
+
+<div class="ps">
+  <p><strong>P.S.</strong> If you're still unsure, think about this. One rental deposit is around €2,500–3,000. One wrongly translated document can cost you weeks. The Blueprint is €29 until 31 December, and if it doesn't help, you get your money back. The only real risk is planning the move without it.</p>
+  <p style="margin: 0;"><a href="https://buy.stripe.com/4gMcN5cum4Vd3o637i8EM04" class="btn">Get the Blueprint · €29<small>Instant access · 14-day money-back promise</small></a></p>
+</div>
 
 <footer>
-  <div class="container footer-inner">
-    <span>© 2026 ThorTheSwedes · Thor Projects AB</span>
-    <div class="footer-links">
-      <div class="social-links">
-        <a href="https://www.instagram.com/thortheswedes/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-        </a>
-        <a href="https://www.facebook.com/thortheswedes" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
-        </a>
-        <a href="https://www.tiktok.com/@thortheswedes_" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
-        </a>
-      </div>
+  <div class="wrap">
+    <img src="images/logo-white.png" alt="Thortheswedes">
+    <div>
+      <span>© 2026 Thor Projects AB</span>
+      <a href="https://www.instagram.com/thortheswedes/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/thortheswedes" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a href="https://www.tiktok.com/@thortheswedes_" target="_blank" rel="noopener noreferrer">TikTok</a>
       <a href="mailto:hello@thortheswedes.com">hello@thortheswedes.com</a>
     </div>
   </div>
 </footer>
 
+<div class="mobile-cta"><a href="https://buy.stripe.com/4gMcN5cum4Vd3o637i8EM04" class="btn">Get the Blueprint · €29</a></div>
+
+<script>
+  (function () {
+    var end = new Date('2026-12-31T23:59:59+01:00').getTime();
+    var els = document.querySelectorAll('[data-timer]');
+    function tick() {
+      var d = end - Date.now();
+      if (d <= 0) { var bar = document.getElementById('deadline'); if (bar) bar.style.display = 'none'; els.forEach(function (e) { e.textContent = 'today'; }); return; }
+      var days = Math.floor(d / 864e5), h = Math.floor(d % 864e5 / 36e5), m = Math.floor(d % 36e5 / 6e4), s = Math.floor(d % 6e4 / 1e3);
+      var t = days + 'd ' + String(h).padStart(2, '0') + 'h ' + String(m).padStart(2, '0') + 'm ' + String(s).padStart(2, '0') + 's';
+      els.forEach(function (e) { e.textContent = t; });
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+</script>
 </body>
 </html>
